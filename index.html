@@ -95,19 +95,25 @@ figure{text-align:center}figcaption{font-size:12px;margin-top:6px}
 .sample .qr{width:92px}.sample b{display:block;font-size:18px}.sample span{display:block;color:var(--gray);font-size:13px}
 .sample a{margin-left:auto;text-decoration:none;background:#ee7d1f;color:#fff;font-weight:700;border-radius:12px;padding:11px 16px;font-size:14px;white-space:nowrap}
 .sample.smart a{background:var(--purple)}
-#account{margin-top:22px;background:#fff;border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
-#account h3{background:var(--navy);color:#fff;padding:15px 24px;font-size:18px;border-bottom:4px solid var(--yellow)}
+#account{margin-top:16px}
 #acc-gate label{display:block;font-weight:700;margin-bottom:10px;word-break:keep-all}
 .gate{display:flex;gap:8px}.gate input{flex:1;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #c6d6d5;border-radius:11px}
 .gate button{font:inherit;font-weight:700;border:0;border-radius:11px;padding:0 20px;background:#14263f;color:#fff;cursor:pointer}
 #acc-msg{min-height:1.5em;margin:8px 0 6px;font-size:13px;color:#c0261a}
-.accgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;padding:22px 24px}
+.accgrid{display:grid;grid-template-columns:1fr;gap:22px;padding:22px 24px}
 .row{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:12px;padding:12px 14px;margin-bottom:8px}
 .row span{width:60px;color:var(--gray);font-size:13px}.row b{flex:1;font-size:17px;word-break:break-all}
 .btn{display:inline-block;background:var(--purple);color:#fff;text-decoration:none;border:0;border-radius:9px;padding:6px 13px;font:700 12px inherit;font-family:inherit;cursor:pointer}
 .row .btn{background:var(--navy)}
 .btn.big{display:block;text-align:center;padding:14px;margin-top:4px;font-size:15px}
 #acc-date{font-size:12px;color:var(--gray);margin-top:8px}
+.tbox{background:#14263f;color:#fff;border-radius:20px;padding:22px 26px;display:flex;align-items:center;gap:20px;box-shadow:0 10px 28px rgba(20,38,63,.28)}
+.dl small{display:block;color:#f4c542;font-weight:700;font-size:13px;margin-bottom:4px}.dl b{font-size:20px;word-break:keep-all}
+.db{margin-left:auto;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+.db a{text-decoration:none;font-weight:700;font-size:15px;border-radius:12px;padding:13px 20px;white-space:nowrap;text-align:center}
+.db .y{background:#f4c542;color:#14263f}.db .o{border:2px solid #fff;color:#fff;padding:11px 18px}
+.fnote{margin:12px 4px 0;font-size:13px;color:#6b7390}.fnote b{color:#14263f}
+#acc-msg:empty{display:none}
 .warn{background:#fdecea;color:#8f1d12;border-radius:16px;padding:18px 20px;font-size:13.500px}
 .warn ul{list-style:disc;padding-left:17px;margin-top:12px}.warn li{margin-top:4px}
 .alert{background:#c0261a;color:#fff;border-radius:11px;padding:14px 16px;font-size:18px;font-weight:800;line-height:1.4;text-align:center}
@@ -129,6 +135,7 @@ footer .brand{width:130px;margin-bottom:14px}
 h1{font-size:27px;margin:8px 0}.herotext p{font-size:12px;max-width:230px;line-height:1.5;word-break:keep-all}
 .cta a{flex:1;text-align:center;padding:13px 8px;font-size:14px}
 .two,.support,.accgrid{grid-template-columns:1fr}
+.tbox{flex-direction:column;align-items:stretch;padding:20px}.db{margin-left:0}.db a{white-space:normal;padding-left:10px;padding-right:10px}
 section{padding:52px 0}.title{margin-bottom:24px}.title h2{font-size:26px}
 .level{flex-wrap:wrap}.step{width:100%;flex-direction:row;align-items:baseline;gap:10px;justify-content:flex-start;padding:10px 16px}.step span{margin-left:auto}
 .step h3{font-size:20px}.shelf{width:100%}.shelf img{height:auto}.level p{flex:none;width:100%;padding:12px 16px}
@@ -173,29 +180,14 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 <article class="online"><img class="" src="img/library.jpg" alt="전자도서관 화면"><h3>미국 원서 전자도서관</h3><p>2,500여 권 · 렉사일 기반<br>AI 도서 추천 · 독서 포트폴리오</p></article></div>
 <ul class="support"><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg></i><div><b>평가 · 학습관리</b><span>레벨테스트 · 성취도 평가 · 성적표 · LMS</span></div></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg></i><div><b>방과후 운영 서류</b><span>연간계획표 · 일일계획 · 서식</span></div></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l8 5V5l-8 5H4zM18.500 9.500a4 4 0 0 1 0 5"/></svg></i><div><b>홍보 자료 지원</b><span>전단 · 안내문 · 온라인 템플릿</span></div></li></ul></div></section>
 
-<section id="try" class="try"><div class="wrap"><div class="title"><h2>샘플이북과 강사용 계정</h2><p>직접 열어보고 수업 화면을 확인하세요</p></div>
+<section id="try" class="try"><div class="wrap"><div class="title"><h2>샘플이북과 강사용 계정</h2></div>
 <div class="two"><article class="sample coco"><img class="qr" src="img/qr_coco.png" alt="CoCo Phonics 샘플이북 QR"><div><b>CoCo Phonics</b><span>1–2학년 파닉스</span></div><a href="https://cdn.cloubot.com/SM/ppt/COCOPhonics2/index.html" target="_blank" rel="noopener">샘플이북 열기 ›</a></article><article class="sample smart"><img class="qr" src="img/qr_smart.png" alt="SNEAKERS 샘플이북 QR"><div><b>SNEAKERS</b><span>3–6학년 정규과정</span></div><a href="https://online.flipbuilder.com/sangbong91/tgcn/" target="_blank" rel="noopener">샘플이북 열기 ›</a></article></div>
 
 <div id="account">
-<h3>강사용 샘플계정</h3>
-<div class="accgrid">
-<div>
-<form id="acc-gate" autocomplete="off">
-<label for="acc-code">코드를 입력하면 샘플계정이 부여되며<br>홈페이지 로그인이 가능합니다.</label>
-<div class="gate"><input id="acc-code" type="text" inputmode="latin" autocapitalize="off" spellcheck="false" placeholder="확인 코드"><button type="submit">확인</button></div>
+<div class="tbox"><div class="dl"><small>강사계정 체험</small><b>이북, PPT 등 모든 기능을 직접 써 보세요</b></div>
+<div class="db"><a class="y" id="lms-go" href="https://sneakersedu.cloubot.com/" rel="noopener">강사계정으로 LMS 바로보기 ›</a><a class="o" href="https://www.sneakersedu.co.kr" target="_blank" rel="noopener">스니커즈 홈페이지 ›</a></div></div>
+<p class="fnote"><b style="white-space:nowrap">프로그램 확인용</b> 샘플계정입니다 · 문의 1899-0597</p>
 <p id="acc-msg" role="status"></p>
-</form>
-<div id="acc-box" hidden>
-<div class="row"><span>아이디</span><b id="acc-id">-</b><button class="btn" data-copy="acc-id" hidden>복사</button></div>
-<div class="row"><span>비밀번호</span><b id="acc-pw">-</b><button class="btn" data-copy="acc-pw" hidden>복사</button></div>
-</div>
-<a class="btn big" href="https://www.sneakersedu.co.kr" target="_blank" rel="noopener">스니커즈 홈페이지 바로가기 ›</a>
-<p id="acc-date"></p>
-</div>
-<div class="warn"><p class="alert">⚠ 비밀번호는<br><mark>정기적으로 변경</mark>됩니다</p><ul>
-<li>방과후 강사님을 위한 <b style="white-space:nowrap">프로그램 확인용</b> 샘플계정입니다.</li>
-<li>문의: 1899-0597</li></ul></div>
-</div>
 </div>
 </div></section>
 
@@ -208,37 +200,23 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 <script src="config.js"></script>
 <script>
 (function(){
-  var KEY='sec-code';
-  function $(i){return document.getElementById(i);}
-  function set(id,v){var el=$('acc-'+id);el.textContent=v||'준비 중 (문의해 주세요)';el.nextElementSibling.hidden=!v;}
-  function show(a){
-    set('id',a.id);set('pw',a.pw);
-    $('acc-date').textContent=a.date?'최종 변경일: '+a.date:'';
-    $('acc-gate').hidden=true;$('acc-box').hidden=false;
-  }
-  function say(t){$('acc-msg').textContent=t;}
-  function store(v){try{if(v)localStorage.setItem(KEY,v);else localStorage.removeItem(KEY);}catch(e){}}
-  function ask(code){
+  var LMS='https://sneakersedu.cloubot.com/', SITE='sneakers';
+  var a=document.getElementById('lms-go'), msg=document.getElementById('acc-msg');
+  function say(t){msg.textContent=t;}
+  function enc(v){return encodeURIComponent(v);}
+  function go(a_){location.href=a_&&a_.id&&a_.pw?LMS+'?uid='+enc(a_.id)+'&pw='+enc(a_.pw):LMS;}
+  try{localStorage.removeItem('sec-code');}catch(e){}
+  window.addEventListener('pageshow',function(){say('');});
+  a.onclick=function(e){
+    e.preventDefault();
+    if(window.ACCOUNT_PREVIEW) return go(window.ACCOUNT_PREVIEW);
     var url=window.ACCOUNT_API_URL||'';
-    if(!url) return say('계정 정보 준비 중입니다. 문의해 주세요.');
-    say('확인 중입니다…');
-    fetch(url,{method:'POST',body:code+'\nsneakers'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(a){
-      if(a.ok){store(code);say('');return show(a);}
-      if(a.reason=='code'){store('');say('코드가 맞지 않습니다. 다시 확인해 주세요.');}
-      else say('계정 정보 준비 중입니다. 문의해 주세요.');
-    }).catch(function(){say('계정 정보를 불러오지 못했습니다. 잠시 후 다시 시도하거나 문의해 주세요.');});
-  }
-  $('acc-gate').onsubmit=function(e){e.preventDefault();var v=$('acc-code').value.trim();if(v)ask(v);else say('코드를 입력해 주세요.');};
-  if(window.ACCOUNT_PREVIEW) show(window.ACCOUNT_PREVIEW);
-  else{var saved='';try{saved=localStorage.getItem(KEY)||'';}catch(e){} if(saved)ask(saved);}
-  document.querySelectorAll('[data-copy]').forEach(function(b){
-    b.onclick=function(){
-      var el=document.getElementById(b.dataset.copy);
-      var fail=function(){var r=document.createRange();r.selectNodeContents(el);var g=getSelection();g.removeAllRanges();g.addRange(r);b.textContent='길게 눌러 복사';};
-      if(!navigator.clipboard) return fail();
-      navigator.clipboard.writeText(el.textContent).then(function(){b.textContent='복사됨';setTimeout(function(){b.textContent='복사'},1500);},fail);
-    };
-  });
+    if(!url){say('로그인 연결 준비 중입니다. 문의해 주세요.');return;}
+    say('로그인 화면을 여는 중입니다…');
+    fetch(url,{method:'POST',body:SITE}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(r){
+      if(r&&r.ok) go(r); else {say('자동 로그인을 준비하지 못해 로그인 화면으로 이동합니다.');setTimeout(go,1500);}
+    }).catch(function(){say('자동 로그인을 준비하지 못해 로그인 화면으로 이동합니다.');setTimeout(go,1500);});
+  };
 })();
 </script>
 </body></html>
