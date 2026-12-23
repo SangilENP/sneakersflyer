@@ -204,11 +204,14 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
   var a=document.getElementById('lms-go'), msg=document.getElementById('acc-msg');
   function say(t){msg.textContent=t;}
   function enc(v){return encodeURIComponent(v);}
-  function go(a_){location.href=a_&&a_.id&&a_.pw?LMS+'?uid='+enc(a_.id)+'&pw='+enc(a_.pw):LMS;}
+  var w=null;   // 눌렀을 때 먼저 열어 두는 새 탭(막히면 같은 탭에서 이동)
+  function go(a_){var u=a_&&a_.id&&a_.pw?LMS+'?uid='+enc(a_.id)+'&pw='+enc(a_.pw):LMS;say('');
+    if(w&&!w.closed){w.location.href=u;}else{location.href=u;}}
   try{localStorage.removeItem('sec-code');}catch(e){}
   window.addEventListener('pageshow',function(){say('');});
   a.onclick=function(e){
     e.preventDefault();
+    try{w=window.open('','_blank');if(w){w.opener=null;w.document.title='여는 중';w.document.body.textContent='로그인 화면을 여는 중입니다…';}}catch(x){w=null;}
     if(window.ACCOUNT_PREVIEW) return go(window.ACCOUNT_PREVIEW);
     var url=window.ACCOUNT_API_URL||'';
     if(!url){say('로그인 연결 준비 중입니다. 문의해 주세요.');return;}
